@@ -1,0 +1,7 @@
+AUTHORITATIVE_SOURCE=github-repository-current-branch
+BASELINE=upload-baseline-2026-08-24
+BUILD_ID=upload-baseline-2026-08-24
+SOURCE_BUILD=upload-baseline-2026-08-24
+NODE5_TRANSPORT=cloudflare-xhttp-tls
+NODE_COUNT_EXPECTED=5
+CLOUDFLARED_MODE=token-authenticated
